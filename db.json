@@ -1,0 +1,3640 @@
+{
+  "items": [
+    {
+      "name": "Albino Scale Mail",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Amulet of Loss",
+      "npc_price": 45000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Ancient Amulet",
+      "npc_price": 500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Ancient Armor",
+      "npc_price": 75000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Ancient Boots",
+      "npc_price": 5000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Ancient Helmet",
+      "npc_price": 42000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Ancient Legs",
+      "npc_price": 45000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Ancient Shield",
+      "npc_price": 900,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Ancient Sword",
+      "npc_price": 40000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Angelic Boots",
+      "npc_price": 95000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Angelic Helmet",
+      "npc_price": 152000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Angelic Plate Armor",
+      "npc_price": 222000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Angelic Platemail",
+      "npc_price": 222000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Angry Soul",
+      "npc_price": 20000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Ankh",
+      "npc_price": 100,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Yaman"
+      ]
+    },
+    {
+      "name": "Aquamarine",
+      "npc_price": 350,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Arcane Cowl",
+      "npc_price": 45000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Arcane Kilt",
+      "npc_price": 50000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Arcane Robe",
+      "npc_price": 64500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Arcane Shoes",
+      "npc_price": 35000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Arming Sword",
+      "npc_price": 20000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Ashlord Backpack",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Ashlord Shield",
+      "npc_price": 40000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Assassin Blade",
+      "npc_price": 6300,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Assassin Dagger",
+      "npc_price": 1000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Axe Ring",
+      "npc_price": 400,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Barbarian Axe",
+      "npc_price": 185,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Risdarick"
+      ]
+    },
+    {
+      "name": "Bascinet",
+      "npc_price": 24000.0,
+      "market_price": 24000.0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Battle Axe",
+      "npc_price": 80,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Bronislav",
+        "Dietrich",
+        "Risdarick"
+      ]
+    },
+    {
+      "name": "Battle Hammer",
+      "npc_price": 120,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Andre",
+        "Bronislav",
+        "Dietrich",
+        "Glorin",
+        "Risdarick"
+      ]
+    },
+    {
+      "name": "Battle Shield",
+      "npc_price": 95,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Andre",
+        "Bronislav",
+        "Dosli",
+        "Risdarick",
+        "Valandril"
+      ]
+    },
+    {
+      "name": "Black Crystal",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Black Pearl",
+      "npc_price": 280,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Annushka",
+        "Asha",
+        "Astrid",
+        "Dianne",
+        "Edea",
+        "Leunaurd",
+        "Lihsha",
+        "Lona",
+        "Rorin"
+      ]
+    },
+    {
+      "name": "Black Shield",
+      "npc_price": 800,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Blazing Crossbow",
+      "npc_price": 70000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Aremis"
+      ]
+    },
+    {
+      "name": "Blazing Greatsword",
+      "npc_price": 300000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Blood Herb",
+      "npc_price": 10000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Blood Mace",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Bloodcurser",
+      "npc_price": 280000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Blue Gem",
+      "npc_price": 25000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Annushka",
+        "Asha",
+        "Astrid",
+        "Dianne",
+        "Edea",
+        "Leunaurd",
+        "Lihsha",
+        "Lona",
+        "Rorin"
+      ]
+    },
+    {
+      "name": "Blue Hood",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Blue Robe",
+      "npc_price": 10000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Blue Spellwand",
+      "npc_price": 5000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Haroun"
+      ]
+    },
+    {
+      "name": "Bolt",
+      "npc_price": 3,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Bone Shield",
+      "npc_price": 100,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Boots of Haste",
+      "npc_price": 30000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Brass Armor",
+      "npc_price": 150,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Andre",
+        "Bronislav",
+        "Dietrich",
+        "Risdarick",
+        "Valandril"
+      ]
+    },
+    {
+      "name": "Brass Helmet",
+      "npc_price": 30,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Dosli",
+        "Hasain",
+        "Noranim",
+        "Valandril"
+      ]
+    },
+    {
+      "name": "Brass Legs",
+      "npc_price": 49,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Dosli",
+        "Hasain",
+        "Valandril"
+      ]
+    },
+    {
+      "name": "Brass Shield",
+      "npc_price": 16,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Dosli",
+        "Hasain",
+        "Valandril"
+      ]
+    },
+    {
+      "name": "Bright Sword",
+      "npc_price": 8000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Broad Sword",
+      "npc_price": 500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Broken Whip",
+      "npc_price": 23500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Burst Arrow",
+      "npc_price": 50,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Chain Armor",
+      "npc_price": 70,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Bronislav",
+        "Dietrich",
+        "Risdarick",
+        "Valandril"
+      ]
+    },
+    {
+      "name": "Chain Helmet",
+      "npc_price": 17,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Bronislav",
+        "Dietrich",
+        "Noranim",
+        "Risdarick"
+      ]
+    },
+    {
+      "name": "Chain Legs",
+      "npc_price": 25,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Bronislav",
+        "Dietrich",
+        "Noranim",
+        "Risdarick",
+        "Valandril"
+      ]
+    },
+    {
+      "name": "Chaos Shield",
+      "npc_price": 2000000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Chimera Mane",
+      "npc_price": 80000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Clerical Mace",
+      "npc_price": 170,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Risdarick"
+      ]
+    },
+    {
+      "name": "Club Ring",
+      "npc_price": 100,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Haroun"
+      ]
+    },
+    {
+      "name": "Crossbow",
+      "npc_price": 160,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Aremis"
+      ]
+    },
+    {
+      "name": "Crown Armor",
+      "npc_price": 12000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Crown Boots",
+      "npc_price": 12000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Crown Helmet",
+      "npc_price": 2500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Crown Legs",
+      "npc_price": 12000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Crown Shield",
+      "npc_price": 8000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Crusader Helmet",
+      "npc_price": 6000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Crystal Ball",
+      "npc_price": 190,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Jodi"
+      ]
+    },
+    {
+      "name": "Crystallized Bow",
+      "npc_price": 40000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Aremis"
+      ]
+    },
+    {
+      "name": "Crystallized Crossbow",
+      "npc_price": 55000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Aremis"
+      ]
+    },
+    {
+      "name": "Crystallized Shield",
+      "npc_price": 16000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Curved Axe",
+      "npc_price": 1200,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Dark Armor",
+      "npc_price": 400,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Dark Helmet",
+      "npc_price": 250,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Dawnlight",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Deathraze",
+      "npc_price": 235000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Deepshadow Amulet",
+      "npc_price": 340000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Deepshadow Boots",
+      "npc_price": 200000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Deepshadow Legs",
+      "npc_price": 285000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Deepshadow Mask",
+      "npc_price": 245000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Deepshadow Robe",
+      "npc_price": 325000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Demon Backpack",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Demon Shield",
+      "npc_price": 30000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Demonbone Armor",
+      "npc_price": 40000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Demonbone Boots",
+      "npc_price": 14000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Demonbone Helmet",
+      "npc_price": 9000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Demonic Axe",
+      "npc_price": 215000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Devil Helmet",
+      "npc_price": 1000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Double Axe",
+      "npc_price": 260,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Aadim",
+        "Cord",
+        "Glorin",
+        "Horif"
+      ]
+    },
+    {
+      "name": "Double Axe Head",
+      "npc_price": 3000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Dragon Hammer",
+      "npc_price": 2000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Dragon Lance",
+      "npc_price": 9000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Dragon Scale Mail",
+      "npc_price": 30000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Dragon Shield",
+      "npc_price": 4000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Dragon Slayer",
+      "npc_price": 40000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Drake Scale Helmet",
+      "npc_price": 850,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Dreadweave Robe",
+      "npc_price": 600000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Dwarven Axe",
+      "npc_price": 1500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Dwarven Helmet",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Dwarven Shield",
+      "npc_price": 100,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Dosli"
+      ]
+    },
+    {
+      "name": "Electric Armor",
+      "npc_price": 10000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Electric Helmet",
+      "npc_price": 5000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Electric Legs",
+      "npc_price": 7000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Elite Knight Armor",
+      "npc_price": 80000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Elite Knight Boots",
+      "npc_price": 40000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Elite Knight Helmet",
+      "npc_price": 52000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Elite Knight Legs",
+      "npc_price": 60000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Elven Amulet",
+      "npc_price": 100,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Haroun"
+      ]
+    },
+    {
+      "name": "Ember Coin",
+      "npc_price": 500,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Evona"
+      ]
+    },
+    {
+      "name": "Emberwake Ring",
+      "npc_price": 400000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Emberwake Tunic",
+      "npc_price": 142000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Envenomed Crossbow",
+      "npc_price": 65000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Aremis"
+      ]
+    },
+    {
+      "name": "Executioner's Sword",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Explosion Rune",
+      "npc_price": 225,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Fiery Armor",
+      "npc_price": 7500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Fiery Bow",
+      "npc_price": 150000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Fiery Hammer",
+      "npc_price": 20000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "Fiery Helmet",
+      "npc_price": 7500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Fire Axe",
+      "npc_price": 8000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Fire Hammer",
+      "npc_price": 20000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "Fire Sword",
+      "npc_price": 4000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Fire Whip",
+      "npc_price": 220000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Fireweaver",
+      "npc_price": 4000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Haroun"
+      ]
+    },
+    {
+      "name": "Flaming Aegis",
+      "npc_price": 375000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Flaming Bow",
+      "npc_price": 18000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Aremis"
+      ]
+    },
+    {
+      "name": "Forgotten Soul",
+      "npc_price": 30000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Frost Dagger",
+      "npc_price": 800,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "Frostwarden",
+      "npc_price": 30000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Haroun"
+      ]
+    },
+    {
+      "name": "Frozen Shield",
+      "npc_price": 29000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Gatecrasher",
+      "npc_price": 4000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Giant Sword",
+      "npc_price": 17000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Golden Amulet",
+      "npc_price": 1600,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Golden Armor",
+      "npc_price": 20000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Golden Legs",
+      "npc_price": 50000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Golden Staff",
+      "npc_price": 20000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "Gold Ring",
+      "npc_price": 8000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Great Fireball Rune",
+      "npc_price": 175,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Green Gem",
+      "npc_price": 25000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Annushka",
+        "Asha",
+        "Astrid",
+        "Dianne",
+        "Edea",
+        "Leunaurd",
+        "Lihsha",
+        "Lona",
+        "Rorin"
+      ]
+    },
+    {
+      "name": "Green Spellwand",
+      "npc_price": 5000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Haroun"
+      ]
+    },
+    {
+      "name": "Grim Boots",
+      "npc_price": 10000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Grim Legs",
+      "npc_price": 30000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Guardian Halberd",
+      "npc_price": 8000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Guardian Shield",
+      "npc_price": 2000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Halberd",
+      "npc_price": 400,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Bronislav",
+        "Dietrich",
+        "Risdarick"
+      ]
+    },
+    {
+      "name": "Heart Backpack",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Heart of Lightning",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Heavy Frozen Missile Rune",
+      "npc_price": 150,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Heavy Halberd",
+      "npc_price": 35000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad",
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Heavy Magic Missile Rune",
+      "npc_price": 75,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Heavy Truncheon",
+      "npc_price": 300000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Hellforged Armor",
+      "npc_price": 10000000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Hellforged Axe",
+      "npc_price": 50000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Hellforged Helmet",
+      "npc_price": 12000000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Hellforged Legs",
+      "npc_price": 300000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Hellforged Shield",
+      "npc_price": 36000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad",
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Holy Scepter",
+      "npc_price": 50000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Hunting Arrow",
+      "npc_price": 4,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Hunting Bolt",
+      "npc_price": 5,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Hunting Bow",
+      "npc_price": 1000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Aremis"
+      ]
+    },
+    {
+      "name": "Huntsman Armor",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Ice Rapier",
+      "npc_price": 1000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Icebound Helmet",
+      "npc_price": 60000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Ignited Bow",
+      "npc_price": 5000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Aremis"
+      ]
+    },
+    {
+      "name": "Illumination Ring",
+      "npc_price": 100,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Aremis"
+      ]
+    },
+    {
+      "name": "Iron Helmet",
+      "npc_price": 150,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Risdarick"
+      ]
+    },
+    {
+      "name": "Imperial Soldier Armor",
+      "npc_price": 5500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Imperial Soldier Legs",
+      "npc_price": 20000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Imperial Soldier Shield",
+      "npc_price": 3000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Knight Armor",
+      "npc_price": 5000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Knight Axe",
+      "npc_price": 2000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Knight Helmet",
+      "npc_price": 2500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Knight Legs",
+      "npc_price": 5000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Lich Grimoire",
+      "npc_price": 108000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Life Ring",
+      "npc_price": 700,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Light Armor",
+      "npc_price": 13000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Light Sword",
+      "npc_price": 4500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Lightbringer Helmet",
+      "npc_price": 40000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "Living Thunder",
+      "npc_price": 1000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Haroun"
+      ]
+    },
+    {
+      "name": "Longsword",
+      "npc_price": 51,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Dalos"
+      ]
+    },
+    {
+      "name": "Mace",
+      "npc_price": 30,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Bronislav",
+        "Dietrich",
+        "Risdarick"
+      ]
+    },
+    {
+      "name": "Magic Plate Armor",
+      "npc_price": 200000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Magic Plate Boots",
+      "npc_price": 80000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Magic Plate Legs",
+      "npc_price": 120000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Mana Fluid",
+      "npc_price": 100,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Mastermind Shield",
+      "npc_price": 50000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Medusa Shield",
+      "npc_price": 8000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Mercenary Sword",
+      "npc_price": 45000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Might Ring",
+      "npc_price": 4000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Mind Stone",
+      "npc_price": 170,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Jodi"
+      ]
+    },
+    {
+      "name": "Minotaur Tome",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Morning Star",
+      "npc_price": 54,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Aadim",
+        "Cord",
+        "Glorin",
+        "Horif"
+      ]
+    },
+    {
+      "name": "Mystic Turban",
+      "npc_price": 1000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Nether Shield",
+      "npc_price": 6600,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Noble Armor",
+      "npc_price": 900,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Observer Helmet",
+      "npc_price": 67000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Observer Shield",
+      "npc_price": 82000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Obsidian Lance",
+      "npc_price": 500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Orb",
+      "npc_price": 750,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Haroun"
+      ]
+    },
+    {
+      "name": "Permafrost Crystal",
+      "npc_price": 3000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "Permafrost Longsword",
+      "npc_price": 900,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "Permafrost Morningstar",
+      "npc_price": 1600,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "Permafrost Robe",
+      "npc_price": 26000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "Permafrost Stone",
+      "npc_price": 7000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "Pharaoh Boots",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Phoenix Backpack",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Plaguespreader Robe",
+      "npc_price": 26000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "Plaguespreader Rod",
+      "npc_price": 2000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "Plate Armor",
+      "npc_price": 400,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Andre",
+        "Bronislav",
+        "Dietrich",
+        "Risdarick",
+        "Valandril"
+      ]
+    },
+    {
+      "name": "Plate Legs",
+      "npc_price": 115,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Valandril"
+      ]
+    },
+    {
+      "name": "Plate Shield",
+      "npc_price": 45,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Dosli",
+        "Hasain"
+      ]
+    },
+    {
+      "name": "Platinum Amulet",
+      "npc_price": 1500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Poisoned Bow",
+      "npc_price": 16000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Aremis"
+      ]
+    },
+    {
+      "name": "Polished Amethyst",
+      "npc_price": 2500,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Dianne",
+        "Edea",
+        "Evona",
+        "Leunaurd",
+        "Lihsha",
+        "Lizbeth"
+      ]
+    },
+    {
+      "name": "Polished Emerald",
+      "npc_price": 3000,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Dianne",
+        "Edea",
+        "Evona",
+        "Leunaurd",
+        "Lihsha",
+        "Lizbeth"
+      ]
+    },
+    {
+      "name": "Polished Ruby",
+      "npc_price": 3000,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Dianne",
+        "Edea",
+        "Evona",
+        "Leunaurd",
+        "Lihsha",
+        "Lizbeth"
+      ]
+    },
+    {
+      "name": "Polished Sapphire",
+      "npc_price": 3000,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Dianne",
+        "Edea",
+        "Evona",
+        "Leunaurd",
+        "Lihsha",
+        "Lizbeth"
+      ]
+    },
+    {
+      "name": "Polished Topaz",
+      "npc_price": 5000,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Dianne",
+        "Edea",
+        "Evona",
+        "Leunaurd",
+        "Lihsha",
+        "Lizbeth"
+      ]
+    },
+    {
+      "name": "Protection Amulet",
+      "npc_price": 100,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Yaman"
+      ]
+    },
+    {
+      "name": "Purple Frozen Starlight",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Quiver",
+      "npc_price": 20000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Red Dragon Scale",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Red Frozen Starlight",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Red Gem",
+      "npc_price": 1000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Annushka",
+        "Asha",
+        "Astrid",
+        "Dianne",
+        "Edea",
+        "Leunaurd",
+        "Lihsha",
+        "Lona",
+        "Rorin"
+      ]
+    },
+    {
+      "name": "Red Robe",
+      "npc_price": 30000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Red Skirt",
+      "npc_price": 150,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "Red Spellwand",
+      "npc_price": 5000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Haroun"
+      ]
+    },
+    {
+      "name": "Red Tunic",
+      "npc_price": 5000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "Ring of Healing",
+      "npc_price": 2000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Ring of the Sky",
+      "npc_price": 20000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Ritual Dagger",
+      "npc_price": 6000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Royal Helmet",
+      "npc_price": 30000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Royal Plate Armor",
+      "npc_price": 35000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Ruby Necklace",
+      "npc_price": 900,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Sacred Arbalest",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Scale Armor",
+      "npc_price": 75,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "P.K."
+      ]
+    },
+    {
+      "name": "Scarab Amulet",
+      "npc_price": 500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Scarab Coin",
+      "npc_price": 150,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Scarab Shield",
+      "npc_price": 1500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Scimitar",
+      "npc_price": 150,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Scorpid Hood",
+      "npc_price": 2300,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Serpent Scepter",
+      "npc_price": 1500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Haroun"
+      ]
+    },
+    {
+      "name": "Serpent Sword",
+      "npc_price": 900,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Shadow Phoenix Backpack",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Shadowfall",
+      "npc_price": 15000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Haroun"
+      ]
+    },
+    {
+      "name": "Shadowfall Crossbow",
+      "npc_price": 200000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Shakirian Blade",
+      "npc_price": 35000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Shakirian Bow",
+      "npc_price": 32000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Aremis"
+      ]
+    },
+    {
+      "name": "Shakirian Shield",
+      "npc_price": 3000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Shakirian Spellbook",
+      "npc_price": 1350,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Shakirian Wand",
+      "npc_price": 6000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Shakirian Waraxe",
+      "npc_price": 1000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Shield of the Heroes",
+      "npc_price": 38000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Silver Amulet",
+      "npc_price": 50,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Yaman"
+      ]
+    },
+    {
+      "name": "Silver Dagger",
+      "npc_price": 500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Silver Mace",
+      "npc_price": 16500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Skull Staff",
+      "npc_price": 6000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Skullbreaker",
+      "npc_price": 78000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Small Amethyst",
+      "npc_price": 200,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Annushka",
+        "Asha",
+        "Astrid",
+        "Dianne",
+        "Edea",
+        "Leunaurd",
+        "Lihsha",
+        "Lona",
+        "Rorin"
+      ]
+    },
+    {
+      "name": "Small Diamond",
+      "npc_price": 300,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Annushka",
+        "Asha",
+        "Astrid",
+        "Dianne",
+        "Edea",
+        "Leunaurd",
+        "Lihsha",
+        "Lona",
+        "Rorin"
+      ]
+    },
+    {
+      "name": "Small Emerald",
+      "npc_price": 250,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Annushka",
+        "Asha",
+        "Astrid",
+        "Dianne",
+        "Edea",
+        "Leunaurd",
+        "Lihsha",
+        "Lona",
+        "Rorin"
+      ]
+    },
+    {
+      "name": "Small Onyx",
+      "npc_price": 460,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Astrid",
+        "Edea",
+        "Leunaurd",
+        "Lihsha"
+      ]
+    },
+    {
+      "name": "Small Ruby",
+      "npc_price": 250,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Annushka",
+        "Asha",
+        "Astrid",
+        "Dianne",
+        "Edea",
+        "Leunaurd",
+        "Lihsha",
+        "Lona",
+        "Rorin"
+      ]
+    },
+    {
+      "name": "Small Sapphire",
+      "npc_price": 250,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Annushka",
+        "Asha",
+        "Astrid",
+        "Dianne",
+        "Edea",
+        "Leunaurd",
+        "Lihsha",
+        "Lona",
+        "Rorin"
+      ]
+    },
+    {
+      "name": "Small Topaz",
+      "npc_price": 440,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Annushka",
+        "Asha",
+        "Astrid",
+        "Dianne",
+        "Edea",
+        "Leunaurd",
+        "Lihsha",
+        "Lona",
+        "Rorin"
+      ]
+    },
+    {
+      "name": "Soldier Helmet",
+      "npc_price": 16,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "P.K."
+      ]
+    },
+    {
+      "name": "Soul Dagger",
+      "npc_price": 200,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Soul Reaper",
+      "npc_price": 7500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "Soulstealer Armor",
+      "npc_price": 218000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Spellbook",
+      "npc_price": 75,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Yaman"
+      ]
+    },
+    {
+      "name": "Spider Silk Armor",
+      "npc_price": 2000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Spike Sword",
+      "npc_price": 1000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Spiked Club",
+      "npc_price": 3200,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Sphinx Claw",
+      "npc_price": 3000,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Arses"
+      ]
+    },
+    {
+      "name": "Staff of Might",
+      "npc_price": 5000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Haroun"
+      ]
+    },
+    {
+      "name": "Stealth Ring",
+      "npc_price": 200,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Haroun"
+      ]
+    },
+    {
+      "name": "Steel Boots",
+      "npc_price": 30000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Steel Helmet",
+      "npc_price": 293,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Dosli",
+        "Hasain",
+        "Noranim"
+      ]
+    },
+    {
+      "name": "Steel Shield",
+      "npc_price": 80,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Andre",
+        "Bronislav",
+        "Dietrich",
+        "Risdarick",
+        "Valandril"
+      ]
+    },
+    {
+      "name": "Stone Skin Amulet",
+      "npc_price": 4500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Stormcaller",
+      "npc_price": 8000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Haroun"
+      ]
+    },
+    {
+      "name": "Strange Helmet",
+      "npc_price": 500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Strange Symbol",
+      "npc_price": 200,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Haffnal"
+      ]
+    },
+    {
+      "name": "Sudden Death Rune",
+      "npc_price": 300,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Swinging Demolisher",
+      "npc_price": 16000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Sword",
+      "npc_price": 25,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Aadim",
+        "Bronislav",
+        "Dalos",
+        "Dietrich",
+        "Risdarick"
+      ]
+    },
+    {
+      "name": "Sword Ring",
+      "npc_price": 100,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Haroun"
+      ]
+    },
+    {
+      "name": "Syringe of Disease",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Talon",
+      "npc_price": 320,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Edea",
+        "Leunaurd",
+        "Lihsha"
+      ]
+    },
+    {
+      "name": "Tainted Soul",
+      "npc_price": 25000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "The Stinger",
+      "npc_price": 7000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "The Sky Piercer",
+      "npc_price": 16500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Time Ring",
+      "npc_price": 1500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Torn Quicksand Boots",
+      "npc_price": 10000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Tower Shield",
+      "npc_price": 8000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Two Handed Sword",
+      "npc_price": 450,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Andre",
+        "Bronislav",
+        "Dalos",
+        "Dietrich",
+        "Risdarick"
+      ]
+    },
+    {
+      "name": "Ultimate Healing Rune",
+      "npc_price": 125,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Umbral Boots",
+      "npc_price": 300000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Umbral Helmet",
+      "npc_price": 300000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Umbral Plate Armor",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Umbral Platemail",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Umbral Robe",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Unholy Halberd",
+      "npc_price": 5500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Unholy Plate Armor",
+      "npc_price": 15000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Vampire Shield",
+      "npc_price": 15000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Vanadinite Armor",
+      "npc_price": 0,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Players"
+      ]
+    },
+    {
+      "name": "Vanadinite Helmet",
+      "npc_price": 36000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Vanadinite Legs",
+      "npc_price": 55000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Vanquisher",
+      "npc_price": 100000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Venomous Mace",
+      "npc_price": 75000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "Violet Gem",
+      "npc_price": 50000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Annushka",
+        "Asha",
+        "Astrid",
+        "Dianne",
+        "Edea",
+        "Leunaurd",
+        "Lihsha",
+        "Lona",
+        "Rorin"
+      ]
+    },
+    {
+      "name": "Viking Helmet",
+      "npc_price": 66,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Dietrich",
+        "Dosli",
+        "Hasain",
+        "Valandril"
+      ]
+    },
+    {
+      "name": "Virulent Armor",
+      "npc_price": 320000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Virulent Clawboots",
+      "npc_price": 100000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Virulent Helmet",
+      "npc_price": 130000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Virulent Legs",
+      "npc_price": 225000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Venerator Mask",
+      "npc_price": 500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Void Mace",
+      "npc_price": 150000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Wand of Light",
+      "npc_price": 4000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Ziyad"
+      ]
+    },
+    {
+      "name": "War Hammer",
+      "npc_price": 1200,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Nah'Bob"
+      ]
+    },
+    {
+      "name": "Warlord Helmet",
+      "npc_price": 42000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Warrior Helmet",
+      "npc_price": 5000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Alesar"
+      ]
+    },
+    {
+      "name": "Watcher Armor",
+      "npc_price": 125000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Watcher Boots",
+      "npc_price": 85000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Watcher Legs",
+      "npc_price": 110000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Webcrawler Boots",
+      "npc_price": 53000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Webcrawler Shield",
+      "npc_price": 12000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Wendigo Staff",
+      "npc_price": 900,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "White Pearl",
+      "npc_price": 160,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Annushka",
+        "Asha",
+        "Astrid",
+        "Dianne",
+        "Edea",
+        "Leunaurd",
+        "Lihsha",
+        "Lona",
+        "Rorin"
+      ]
+    },
+    {
+      "name": "Wooden Maul",
+      "npc_price": 2000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Wulkan"
+      ]
+    },
+    {
+      "name": "Yellow Gem",
+      "npc_price": 2000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Annushka",
+        "Asha",
+        "Astrid",
+        "Dianne",
+        "Edea",
+        "Leunaurd",
+        "Lihsha",
+        "Lona",
+        "Rorin"
+      ]
+    },
+    {
+      "name": "Yellow Robe",
+      "npc_price": 18000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Draculd"
+      ]
+    },
+    {
+      "name": "Red Heels",
+      "npc_price": 41500,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "War Axe",
+      "npc_price": 80000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "High Heels of Seduction",
+      "npc_price": 84000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Arcane Tunic",
+      "npc_price": 125000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Plague Mask",
+      "npc_price": 145000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Jade Tear",
+      "npc_price": 165000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Ruby Tear",
+      "npc_price": 165000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Jadeite Boots",
+      "npc_price": 178000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "The Deathraze",
+      "npc_price": 235000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Artifact of Penance",
+      "npc_price": 250000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "The Bloodcurser",
+      "npc_price": 280000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Mirror Shield",
+      "npc_price": 310000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Umbral Legs",
+      "npc_price": 335000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Chaos Axe",
+      "npc_price": 600000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Chaos Mace",
+      "npc_price": 600000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Chaos Sword",
+      "npc_price": 600000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "The Dawnbringer",
+      "npc_price": 600000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "The Lightbane",
+      "npc_price": 600000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "The Twilight",
+      "npc_price": 600000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "The Ward of Sheol",
+      "npc_price": 625000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Solar Amulet",
+      "npc_price": 666000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Hallowed Flame",
+      "npc_price": 145000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Abyssal Scriptures",
+      "npc_price": 8000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Abysmor Claw",
+      "npc_price": 8000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Eyes of Abysmor",
+      "npc_price": 8000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Hallowed Piece of Cloth",
+      "npc_price": 6000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Prismatic Shard",
+      "npc_price": 5000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Abyssal Fang",
+      "npc_price": 5000,
+      "market_price": 0,
+      "stackable": false,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "Platinum Coin",
+      "npc_price": 100,
+      "market_price": 0,
+      "stackable": true,
+      "sellto": [
+        "Drolgruth"
+      ]
+    },
+    {
+      "name": "short sword",
+      "npc_price": 50.0,
+      "market_price": 0.0,
+      "sellto": [
+        ""
+      ],
+      "stackable": false
+    },
+    {
+      "name": "gold coin",
+      "npc_price": 1.0,
+      "market_price": 0.0,
+      "sellto": [
+        ""
+      ],
+      "stackable": false
+    },
+    {
+      "name": "pink pearl",
+      "npc_price": 460.0,
+      "market_price": 0.0,
+      "sellto": [
+        ""
+      ],
+      "stackable": true
+    },
+    {
+      "name": "pixie dust",
+      "npc_price": 1760.0,
+      "market_price": 0.0,
+      "sellto": [
+        ""
+      ],
+      "stackable": true
+    },
+    {
+      "name": "enchanted piece of cloth",
+      "npc_price": 1540.0,
+      "market_price": 0.0,
+      "sellto": [
+        ""
+      ],
+      "stackable": true
+    },
+    {
+      "name": "fairy wand",
+      "npc_price": 1460.0,
+      "market_price": 0.0,
+      "sellto": [
+        ""
+      ],
+      "stackable": false
+    },
+    {
+      "name": "sapphire bangle",
+      "npc_price": 2230.0,
+      "market_price": 0.0,
+      "sellto": [
+        ""
+      ],
+      "stackable": false
+    },
+    {
+      "name": "pegasus hoof",
+      "npc_price": 3160.0,
+      "market_price": 0.0,
+      "sellto": [
+        ""
+      ],
+      "stackable": false
+    },
+    {
+      "name": "pink talon",
+      "npc_price": 540.0,
+      "market_price": 0.0,
+      "sellto": [
+        ""
+      ],
+      "stackable": false
+    },
+    {
+      "name": "rose gem",
+      "npc_price": 40000.0,
+      "market_price": 0.0,
+      "sellto": [
+        ""
+      ],
+      "stackable": false
+    },
+    {
+      "name": "azure gem",
+      "npc_price": 30000.0,
+      "market_price": 0.0,
+      "sellto": [
+        ""
+      ],
+      "stackable": false
+    },
+    {
+      "name": "purple tome",
+      "npc_price": 3000.0,
+      "market_price": 0.0,
+      "sellto": [
+        ""
+      ],
+      "stackable": false
+    },
+    {
+      "name": "golden leg",
+      "npc_price": 50000.0,
+      "market_price": 0.0,
+      "sellto": [
+        ""
+      ],
+      "stackable": false
+    },
+    {
+      "name": "crystal elite token",
+      "npc_price": 0.0,
+      "market_price": 3333.0,
+      "sellto": [
+        ""
+      ],
+      "stackable": false
+    }
+  ],
+  "supplies": [
+    {
+      "name": "UH",
+      "price": 145.0
+    },
+    {
+      "name": "SD",
+      "price": 330.0
+    },
+    {
+      "name": "GFB",
+      "price": 195.0
+    },
+    {
+      "name": "HMM",
+      "price": 85.0
+    },
+    {
+      "name": "XPL",
+      "price": 450.0
+    },
+    {
+      "name": "FHMM",
+      "price": 3000.0
+    },
+    {
+      "name": "RoH",
+      "price": 2000.0
+    },
+    {
+      "name": "Big Mana Potion",
+      "price": 850.0
+    },
+    {
+      "name": "Ring of Purity",
+      "price": 35000.0
+    },
+    {
+      "name": "Ring of Purity (Minute)",
+      "price": 233.33
+    },
+    {
+      "name": "Piercing Arrow",
+      "price": 15.0
+    },
+    {
+      "name": "Piercing bolt",
+      "price": 15.0
+    },
+    {
+      "name": "H-Bolt",
+      "price": 50.0
+    },
+    {
+      "name": "H-Arrow",
+      "price": 50.0
+    },
+    {
+      "name": "Explosive Runes",
+      "price": 55.0
+    }
+  ]
+}
